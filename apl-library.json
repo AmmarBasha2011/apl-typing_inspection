@@ -1,0 +1,20 @@
+{
+  "name": "typing_inspection",
+  "package": "typing-inspection",
+  "version": "1.0.0",
+  "title": "مكتبة typing_inspection — مكتبة typing_inspection للغة APL للغة APL",
+  "description": "مكتبة typing_inspection للغة APL. كلمات عربية للغة APL تلف حزمة typing_inspection.",
+  "entry": "typing_inspection_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "typing-inspection"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "typing_inspection"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-typing_inspection"
+}
